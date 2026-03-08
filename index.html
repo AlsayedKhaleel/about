@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alsayed Ali | Flutter Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans leading-normal tracking-normal">
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold text-blue-400">AK.</h1>
+        <div class="space-x-6">
+            <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+            <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <header class="py-20 px-6 max-w-6xl mx-auto text-center md:text-left flex flex-col md:flex-row items-center">
+        <div class="md:w-2/3">
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-4">Hi, I'm <span class="text-blue-500">Alsayed Ali</span></h2>
+            <p class="text-xl text-gray-400 mb-6">Computer Scientist & Flutter Developer based in Al Gharbeia, Egypt.</p>
+            <div class="flex space-x-4 justify-center md:justify-start">
+                <a href="https://github.com/AlsayedKhaleel/" target="_blank" class="bg-gray-800 p-3 rounded-full hover:bg-blue-600 transition"><i class="fab fa-github fa-lg"></i></a>
+                <a href="https://www.linkedin.com/in/alsayed-khaleel-76bb54388/" target="_blank" class="bg-gray-800 p-3 rounded-full hover:bg-blue-600 transition"><i class="fab fa-linkedin fa-lg"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-gray-800 py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold mb-8 text-center">Technical Skills</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="p-6 bg-gray-700 rounded-lg shadow-lg">Flutter & Dart</div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-lg">Git & GitHub</div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-lg">State Management</div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-lg">Hive Database</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <h3 class="text-3xl font-bold mb-12 text-center">Featured Projects</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-blue-500 transition">
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Notes App</h4>
+                    <p class="text-gray-400 mb-4">Efficient note-taking app utilizing Hive for local database persistence.</p>
+                    <span class="text-xs font-mono text-blue-400">Flutter • Hive</span>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-blue-500 transition">
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">BMI Calculator</h4>
+                    <p class="text-gray-400 mb-4">A sleek tool to calculate body mass index with real-time UI updates.</p>
+                    <span class="text-xs font-mono text-blue-400">Flutter • UI/UX</span>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-blue-500 transition">
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Quiz App</h4>
+                    <p class="text-gray-400 mb-4">Interactive Q&A application featuring dynamic scoring and result tracking.</p>
+                    <span class="text-xs font-mono text-blue-400">Flutter • Dart</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-gray-800 py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold mb-8 text-center">Get In Touch</h3>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <p class="text-gray-400 mb-4">I'm currently looking for new opportunities. Feel free to reach out!</p>
+                    <p class="mb-2"><i class="fas fa-envelope text-blue-400 mr-2"></i> alsayed.ali.khaleel@gmail.com</p>
+                    <p><i class="fas fa-phone text-blue-400 mr-2"></i> 01116050171</p>
+                </div>
+                <form action="https://formspree.io/f/mlgpdwvl" method="POST" class="space-y-4">
+                    <input type="text" name="name" placeholder="Your Name" class="w-full p-3 rounded bg-gray-900 border border-gray-700 focus:border-blue-500 outline-none" required>
+                    <input type="email" name="email" placeholder="Your Email" class="w-full p-3 rounded bg-gray-900 border border-gray-700 focus:border-blue-500 outline-none" required>
+                    <textarea name="message" rows="4" placeholder="Your Message" class="w-full p-3 rounded bg-gray-900 border border-gray-700 focus:border-blue-500 outline-none" required></textarea>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 py-3 rounded font-bold transition">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
